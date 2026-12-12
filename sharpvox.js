@@ -28,7 +28,7 @@
     tts = TTS;
   } else {
     tts = await Scratch.external.evalAndReturn(
-      "https://raw.githubusercontent.com/dectalk/tw-dectalk/39b38c7acdbb4778d6e4380f3928f820217a1b4f/dist/sharpvox.js",
+      "https://raw.githubusercontent.com/dectalk/tw-dectalk/3fca8c8e397c5574b0df9e7f7f1b58df0896e49d/dist/sharpvox.js",
       "TTS"
     );
   }
