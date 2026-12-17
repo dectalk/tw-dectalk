@@ -1,6 +1,6 @@
 // Name: SharpVox Text to Speech
 // ID: nishiowoDectalk
-// Description: Text to speech powered by SharpVox (previously DECtalk). Does not use an internet connection, so it works offline. English only.
+// Description: Text to speech powered by SharpVox (previously DECtalk). Does not use an internet connection, so it works offline.
 // By: NishiOwO
 // License: BSD-3-Clause
 // Context: Don't translate "SharpVox" - it's the name of the text-to-speech library.
