@@ -5015,7 +5015,7 @@ embedded = true;
     tts = TTS;
   } else {
     tts = await Scratch.external.evalAndReturn(
-      "https://raw.githubusercontent.com/dectalk/tw-dectalk/3fca8c8e397c5574b0df9e7f7f1b58df0896e49d/dist/dectalk.js",
+      "https://raw.githubusercontent.com/dectalk/tw-dectalk/6448037b450869912f5f93d937db2ea3f4f328d8/dist/dectalk.js",
       "TTS"
     );
   }
