@@ -1,4 +1,4 @@
-#ifdef SHARPVOX
+#ifdef KONTALK
 #include <DTCompat.h>
 #else
 #include <epsonapi.h>
