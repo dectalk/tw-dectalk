@@ -1,6 +1,6 @@
 // Name: KonTalk Text to Speech
 // ID: nishiowoDectalk
-// Description: Text to speech powered by KonTalk (previously DECtalk). Does not use an internet connection, so it works offline.
+// Description: Text to speech powered by KonTalk (previously SharpVox/DECtalk). Does not use an internet connection, so it works offline.
 // By: NishiOwO
 // License: BSD-3-Clause
 // Context: Don't translate "KonTalk" - it's the name of the text-to-speech library.
